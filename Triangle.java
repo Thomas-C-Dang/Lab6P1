@@ -3,6 +3,9 @@ import java.util.Scanner;
 /**
  * Makes triangle instances, and enables the user to customize their triangle 
  * in several ways
+ * 1. Makes 3 separate triangle instances, with the third opting the user in to enter input (2 of these triangle outputs are printed out)
+ * 2. Scanner object is made, asks the user for input on the name, base and height
+ * 3. Third triangle output is printed out
  *
  * @author Thomas Dang
  * @version 1.0
